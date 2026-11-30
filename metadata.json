@@ -1,0 +1,6 @@
+{
+  "name": "Stride200",
+  "description": "Minimalist 1-year evening weight-loss and 200m outdoor compound workout tracker with atmospheric twilight design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Stride200</string>
+    <string name="nav_today">Today</string>
+    <string name="nav_workout">Workout</string>
+    <string name="nav_progress">Progress</string>
+    <string name="status_rest_day">Rest Day</string>
+    <string name="cta_start">Start</string>
+    <string name="cta_reset_personalize">Reset &amp; Enter My Data</string>
+    <string name="label_preview_mode">Sample Preview</string>
+    <string name="cd_profile_settings">Baseline profile and settings</string>
+    <string name="cd_close_player">Exit workout player</string>
+    <string name="cd_add_lap">Add one 200m compound lap</string>
+    <string name="cd_remove_lap">Remove one 200m compound lap</string>
+    <string name="cd_play_pause">Play or pause workout timer</string>
+    <string name="cd_skip_step">Skip to next exercise step</string>
+    <string name="cd_toggle_sound">Toggle interval chime cues</string>
+    <string name="cd_twilight_track_banner">Twilight 200-meter outdoor running track illustration</string>
+</resources>
